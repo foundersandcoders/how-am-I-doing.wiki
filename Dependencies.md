@@ -1,0 +1,1 @@
+This project uses **caminte** for ORM. Read the documentation [here](http://www.camintejs.com/en/guide).
